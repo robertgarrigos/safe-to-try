@@ -8,7 +8,7 @@
     {"tipus": "preferencia", "text": "Preferiries que se n'ocupés una altra persona i no en Pol. No en tens cap motiu concret."},
     {"tipus": "objeccio", "text": "Has mirat el compte: hi ha 3.400 €. D'aquí a deu dies s'hi carrega l'assegurança del local, que són 900 €.", "resolta_si": "queden diners per pagar l'assegurança (terminis, una altra font, una opció més barata…)", "si_no": "El banc torna el rebut i el local es queda sense assegurança."},
     {"tipus": "preferencia", "text": "T'agraden més les estufes de llenya. Et recorden casa els avis."},
-    {"tipus": "objeccio", "text": "Has trucat a l'empresa de sempre: no poden venir fins d'aquí a sis setmanes.", "resolta_si": "el local es pot escalfar abans de sis setmanes, encara que sigui provisionalment", "si_no": "Passeu sis setmanes més de fred i marxen més famílies."},
+    {"tipus": "objeccio", "text": "Has trucat a l'empresa de sempre: no poden venir fins d'aquí a sis setmanes.", "resolta_si": "el local es pot escalfar abans de sis setmanes, encara que sigui provisionalment", "si_no": "Passeu fred sis setmanes més i marxen més famílies."},
     {"tipus": "recurs", "text": "La teva cunyada té quatre estufes elèctriques i us les deixa fins a la primavera.", "ajuda": 5}
   ]
 }

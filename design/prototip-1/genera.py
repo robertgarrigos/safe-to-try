@@ -86,11 +86,11 @@ PORTADA = """<section class="full"><h1>Safe to Try</h1><p><b>Prototip 1 per a un
 <tr><td>10</td><td>Qüestionari</td><td>1 per persona</td></tr></table>
 <h2>Preparar el material</h2><ol>
 <li>Imprimeix a una cara i al <b>100 %</b>, sense «ajustar a la pàgina». Pot ser en blanc i negre. Millor en paper gruixut.</li>
-<li>Retalla les cartes per les línies de punts. La <b>solució</b> és la carta que surt cap per avall, a baix a la dreta. Ha de retallar algú que no jugui.</li>
-<li>Fes tres piles, una per repte, amb la solució a sota de tot i cap per avall.</li>
+<li>Retalla les cartes per les línies de punts. La <b>solució</b> és la carta que surt cap per avall, a baix a la dreta. Les ha de retallar algú que no jugui.</li>
+<li>Fes tres piles, una per a cada repte, amb la solució a sota de tot i cap per avall.</li>
 <li>Busca <b>3 monedes</b> per marcar el tauler, i llapis.</li></ol>
 <h2>El dia de la prova</h2><ol>
-<li>Reparteix el qüestionari i fes omplir només la <b>part 1, abans d'explicar res</b>. Després dobleu el full per la meitat.</li>
+<li>Reparteix el qüestionari i fes omplir només la <b>part 1, abans d'explicar res</b>. Després, fes-los doblegar el full per la meitat.</li>
 <li>Dona les regles i <b>no expliquis el joc</b>. Han d'aprendre'l llegint. Si s'encallen més de dos minuts, ajuda'ls i apunta on ha estat.</li>
 <li>Mira i omple el full d'observació. No diguis si una objecció és vàlida, encara que t'ho preguntin.</li>
 <li>En acabar, feu el tancament i la <b>part 2</b> del qüestionari.</li></ol>
@@ -104,7 +104,7 @@ REGLES = """<section class="full"><h1>Regles</h1>
 <h2>Què hi pot haver en una carta</h2>
 <table><tr><th style="width:27%">Objecció</th><td>Un motiu per no tirar endavant la proposta tal com està: un dany, un risc o una millora que val la pena. <b>Cal canviar la proposta.</b></td></tr>
 <tr><th>Preocupació</th><td>Una sospita que ara no podeu demostrar. <b>S'anota, però no atura l'acord.</b></td></tr>
-<tr><th>Preferència</th><td>«A mi m'agradaria més…». <b>Es deixa anar.</b></td></tr>
+<tr><th>Preferència</th><td>«A mi m'agradaria més…». <b>S'escolta, però no cal fer-hi res.</b></td></tr>
 <tr><th>Recurs</th><td>Una cosa que pot ajudar. <b>S'ofereix quan milloreu la proposta.</b></td></tr></table>
 <h2>Preparació</h2><ol>
 <li>Poseu el tauler al mig, amb una moneda a <b>Confiança 5</b>, una a <b>Temps 10</b> i una al <b>pas 1</b>.</li>
@@ -114,12 +114,12 @@ REGLES = """<section class="full"><h1>Regles</h1>
 <h2>Com es juga un repte</h2>
 <ol><li><b>El motiu.</b> Llegiu la carta de repte. Tothom entén què passa i què cal?</li>
 <li><b>La proposta.</b> Llegiu-la. Només s'hi val a preguntar «què vol dir…?», no «per què…?». Encara no expliqueu què sabeu.</li>
-<li><b>Resposta breu.</b> Una frase cadascú: com us arriba la proposta? Ningú no replica. Podeu insinuar que sabeu alguna cosa, però no expliqueu la carta.</li>
-<li><b>Les mans.</b> Compteu fins a tres i ensenyeu la mà tots alhora:<br><b>Polze amunt:</b> endavant. <b>Palma avall:</b> tinc una preocupació. <b>Palma amunt:</b> tinc una possible objecció.<br>Si dubteu entre les dues, palma amunt. Si no hi ha cap palma amunt, aneu al pas 6.</li>
-<li><b>Comprovar i millorar.</b> Trieu <b>una</b> persona amb la palma amunt i comproveu el seu argument (full següent). Després torneu al pas 4.</li>
+<li><b>Resposta breu.</b> Una frase cadascú: què us sembla la proposta, d'entrada? Ningú no replica. Podeu insinuar que sabeu alguna cosa, però no expliqueu la carta.</li>
+<li><b>Les mans.</b> Compteu fins a tres i ensenyeu la mà tots alhora:<br><b>Polze amunt:</b> endavant. <b>Palmell vertical, fent girar una mica la mà:</b> tinc una preocupació. <b>Palmell amunt:</b> tinc una possible objecció.<br>Si dubteu entre totes dues coses, palmell amunt. Si no hi ha cap palmell amunt, aneu al pas 6.</li>
+<li><b>Comprovar i millorar.</b> Trieu <b>una</b> persona amb el palmell amunt i comproveu el seu argument (full següent). Després torneu al pas 4.</li>
 <li><b>L'acord.</b> Celebreu-ho! Escriviu l'acord i trieu la revisió. Qui tingui una preocupació la diu en una frase, i en podeu anotar <b>una</b>.</li>
 <li><b>La prova.</b> Gireu la solució i mireu què ha passat.</li></ol>
-<div class="nota"><b>Exemple de comprovació.</b> El grup vol sopar divendres a cal Jan.<br>— «En Jan té obres i no hi ha cuina.» Si no canviem res, no podrem sopar: <b>objecció</b>. Canviem de casa.<br>— «Potser plourà.» No ho sabem i el sopar és a dins: com a molt, <b>preocupació</b>.<br>— «M'agrada més dissabte.» Divendres també pot venir: <b>preferència</b>.</div></section>
+<div class="nota"><b>Exemple de comprovació.</b> El grup vol sopar divendres a cal Jan.<br>— «En Jan fa obres i no hi ha cuina.» Si no canviem res, no podrem sopar: <b>objecció</b>. Canviem de casa.<br>— «Potser plourà.» No ho sabem i el sopar és a dins: com a molt, <b>preocupació</b>.<br>— «M'agrada més dissabte.» Divendres també pot venir: <b>preferència</b>.</div></section>
 <section class="full"><h2 style="margin-top:0">Pas 5: comprovar un argument</h2>
 <p><b>Pagueu 1 de temps.</b> La persona explica el que sap amb les seves paraules. El grup es pregunta, si no canviem res:</p>
 <ol><li>Ens portarà a un resultat que volem evitar?</li><li>Ens exposa a un risc que no volem córrer?</li><li>Ens perdem una millora que val la pena?</li></ol>
@@ -148,8 +148,8 @@ def pista(vals, marques):
 PASSOS = [
  ("1. El motiu", "«Què passa i què ens cal? Ho entén tothom?»", "Llegiu el repte."),
  ("2. La proposta", "«Hi ha cap pregunta per entendre-la?»", "Només «què vol dir…?»."),
- ("3. Resposta breu", "«Com us arriba? Una frase cadascú.»", "Ningú no replica."),
- ("4. Les mans", "«Un, dos, tres: mans!»", "<b>Polze amunt:</b> endavant<br><b>Palma avall:</b> preocupació<br><b>Palma amunt:</b> possible objecció<br><br>Cap palma amunt? <b>Al pas 6.</b>"),
+ ("3. Resposta breu", "«Què us sembla, d'entrada? Una frase cadascú.»", "Ningú no replica."),
+ ("4. Les mans", "«Un, dos, tres: mans!»", "<b>Polze amunt:</b> endavant<br><b>Palmell vertical, girant una mica:</b> preocupació<br><b>Palmell amunt:</b> possible objecció<br><br>Cap palmell amunt? <b>Al pas 6.</b>"),
  ("5. Comprovar i millorar", "«Explica'ns què saps.»<br>«Algú no ho veu com una objecció?»<br>«Com ho resolem?»", "Pagueu 1 de temps.<br><b>Torneu al pas 4.</b>"),
  ("6. L'acord", "«Tenim un acord!»<br>«Quan el revisem?»<br>«Quina preocupació anotem?»", "Aviat: 1 de temps.<br>D'aquí a un any: gratis."),
  ("7. La prova", "«Girem la solució.»", "+1 objecció resolta<br>−1 / −2 no resolta<br>+1 preocupació encertada"),
@@ -158,14 +158,14 @@ TAULER = ('<section class="full ample"><b>CONFIANÇA</b>' + pista(range(15), {0:
   + '<b>TEMPS</b> (per a tota la partida)' + pista(range(10, -1, -1), {10: "inici", 0: "s'ha acabat"})
   + '<b>PASSOS</b> (qui facilita llegeix les frases)<div class="passos" style="margin-top:1mm">' + "".join(f"<div><h3>{a}</h3><i>{b}</i>{c}</div>" for a, b, c in PASSOS)
   + '</div><div class="tres"><div><h3>És una objecció? Si no canviem res…</h3>1. Ens portarà a un resultat que volem evitar?<br>2. Ens exposa a un risc que no volem córrer?<br>3. Ens perdem una millora que val la pena?</div>'
-  '<div><h3>Recordeu</h3>Una objecció és un regal: us diu què cal millorar.<br>Una preocupació s\'anota. Una preferència es deixa anar.<br>No cal que sigui perfecte: prou bo per ara i prou segur per provar-ho.</div></div></section>')
+  '<div><h3>Recordeu</h3>Una objecció és un regal: us diu què cal millorar.<br>Una preocupació s\'anota. Una preferència s\'escolta i prou.<br>No cal que sigui perfecte: prou bo per ara i prou segur per provar-ho.</div></div></section>')
 
 OBS = ('<section class="full"><h1>Full d\'observació</h1><p>Data: _________ &nbsp; Persones: ______ &nbsp; Coneixien el consentiment: ____ &nbsp; Inici: ______ &nbsp; Final: ______</p>'
   '<table><tr><th style="width:43%"></th><th>Regles</th><th>Repte A</th><th>Repte B</th><th>Repte C</th></tr>'
   + "".join(f'<tr style="height:8mm"><td>{t}</td>' + ("<td></td>" if regles else '<td style="background:#ddd"></td>') + "<td></td>" * 3 + "</tr>" for t, regles in [
     ("Minuts", 1), ("Vegades que han hagut de consultar les regles", 0), ("Arguments comprovats", 0), ("Objeccions que han sortit (de 2)", 0),
     ("Preferències o preocupacions tractades com a objecció", 0), ("Objeccions que algú tenia i ha callat", 0), ("Revisió triada (aviat / un any)", 0),
-    ("Confiança en acabar", 0), ("Temps que queda", 0), ("Algú no ha parlat gairebé gens?", 0)])
+    ("Confiança en acabar", 0), ("Temps que queda", 0), ("Hi ha algú que gairebé no hagi parlat?", 0)])
   + '</table>' + "".join(f'<h2>{t}</h2>' + '<div class="linia"></div>' * n for t, n in [
     ("On s'han encallat? Quina regla han entès malament?", 3), ("Quan han rigut, dubtat o discutit de debò?", 2), ("Han fet trampes sense voler? (explicar la carta abans d'hora, ensenyar-la…)", 2), ("Una sola cosa per canviar abans de la pròxima prova", 2)])
   + '<div class="nota" style="font-size:9pt;margin-top:5mm"><b>Respostes esperades del qüestionari</b> (no les ensenyis fins al final)<br>Local tancat: canviar la proposta (objecció). &nbsp; En blau: sense apuntar res (preferència).<br>Potser no vindrà gent: apuntar-ho (preocupació). &nbsp; No podrem pagar el lloguer: canviar la proposta (objecció).</div></section>')

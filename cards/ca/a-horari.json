@@ -1,14 +1,14 @@
 {
   "id": "A", "idioma": "ca", "titol": "L'horari de les reunions",
   "motiu": "Des que han entrat dues famílies noves, a cada reunió hi falta algú i els acords s'han de tornar a explicar.",
-  "necessitat": "Ens cal un horari en què hi pugui ser tothom qui ha de decidir.",
+  "necessitat": "Ens cal un horari que vagi bé a tothom qui ha de decidir.",
   "proposta": "Ens reunirem cada dimarts a les 17 h a la sala petita, durant dues hores. La Berta enviarà la convocatòria.",
   "veus": [
-    {"tipus": "preferencia", "text": "T'estimaries més trobar-vos al matí. A la tarda també pots venir."},
+    {"tipus": "preferencia", "text": "T'estimaries més que us trobéssiu al matí. A la tarda també pots venir."},
     {"tipus": "objeccio", "text": "Saps que els dimarts la coral ocupa la sala petita fins a les 18 h.", "resolta_si": "canvia l'hora, el dia o el lloc", "si_no": "La coral us fa fora el primer dia."},
-    {"tipus": "preocupacio", "text": "Et fa por que dues hores es facin llargues. No n'heu fet mai cap de tan llarga."},
+    {"tipus": "preocupacio", "text": "Et fa por que dues hores es facin llargues. No heu fet mai cap reunió tan llarga."},
     {"tipus": "recurs", "text": "Tens les claus de l'ateneu, que els dimarts és buit.", "ajuda": 2},
-    {"tipus": "objeccio", "text": "La Berta t'ha dit que d'aquí a un mes plega. Et deixa explicar-ho.", "resolta_si": "la convocatòria no depèn només de la Berta", "si_no": "Al segon mes ningú convoca i no ve ningú."},
+    {"tipus": "objeccio", "text": "La Berta t'ha dit que d'aquí a un mes plega. Et deixa explicar-ho.", "resolta_si": "la convocatòria no depèn només de la Berta", "si_no": "Al segon mes ningú no convoca la reunió i no ve ningú."},
     {"tipus": "preferencia", "text": "La sala petita et sembla lletja."}
   ]
 }
