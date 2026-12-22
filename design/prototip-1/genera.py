@@ -25,6 +25,8 @@ table { width: 100%; border-collapse: collapse; margin: 1.5mm 0 3mm }
 td, th { border: .25mm solid #555; padding: 1.3mm 2mm; text-align: left; vertical-align: top }
 th { background: #e6e6e6 }
 .nota { border: .5mm solid #111; padding: 2.5mm 3.5mm; margin: 3mm 0 }
+.regles { font-size: 12pt; padding-top: 13mm } .regles h2 { font-size: 15pt } .regles h2:first-child { margin-top: 0 } .regles li { margin-bottom: 1mm }
+.num { position: absolute; bottom: 9mm; right: 18mm; font-size: 8.5pt }
 .carta { border: .25mm dashed #777; padding: 5mm; display: flex; flex-direction: column }
 .cap { display: flex; justify-content: space-between; align-items: baseline; font-size: 8pt; font-weight: 700;
   text-transform: uppercase; letter-spacing: .05em; border-bottom: .4mm solid #111; padding-bottom: 1.2mm }
@@ -78,12 +80,12 @@ PORTADA = """<section class="full"><h1>Safe to Try</h1><p><b>Prototip 1 per a un
 <h2>Què hi ha en aquest PDF</h2>
 <table><tr><th>Full</th><th>Contingut</th><th>Còpies</th></tr>
 <tr><td>1</td><td>Aquesta guia, per a qui organitza la prova</td><td>1</td></tr>
-<tr><td>2-3</td><td>Regles</td><td>1 o 2</td></tr>
-<tr><td>4</td><td>Tauler: confiança, temps i passos</td><td>1</td></tr>
-<tr><td>5-7</td><td>Reptes A, B i C (9 cartes cada un)</td><td>1</td></tr>
-<tr><td>8</td><td>Full d'acords</td><td>1</td></tr>
-<tr><td>9</td><td>Full d'observació, per a qui mira</td><td>1</td></tr>
-<tr><td>10</td><td>Qüestionari</td><td>1 per persona</td></tr></table>
+<tr><td>2-4</td><td>Regles</td><td>1 o 2</td></tr>
+<tr><td>5</td><td>Tauler: confiança, temps i passos</td><td>1</td></tr>
+<tr><td>6-8</td><td>Reptes A, B i C (9 cartes cada un)</td><td>1</td></tr>
+<tr><td>9</td><td>Full d'acords</td><td>1</td></tr>
+<tr><td>10</td><td>Full d'observació, per a qui mira</td><td>1</td></tr>
+<tr><td>11</td><td>Qüestionari</td><td>1 per persona</td></tr></table>
 <h2>Preparar el material</h2><ol>
 <li>Imprimeix a una cara i al <b>100 %</b>, sense «ajustar a la pàgina». Pot ser en blanc i negre. Millor en paper gruixut.</li>
 <li>Retalla les cartes per les línies de punts. La <b>solució</b> és la carta que surt cap per avall, a baix a la dreta. Les ha de retallar algú que no jugui.</li>
@@ -98,7 +100,7 @@ PORTADA = """<section class="full"><h1>Safe to Try</h1><p><b>Prototip 1 per a un
 <p><b>Què volem saber:</b> si s'entén sense explicacions, si hi ha moments de dubte de debò i si, en acabar, tothom sap distingir una objecció d'una preferència. Els números encara no s'han provat: és normal que calgui canviar-los.</p>
 </section>"""
 
-REGLES = """<section class="full"><h1>Regles</h1>
+REGLES = """<section class="full regles"><h1>Regles</h1>
 <p>Sou un grup que ha de prendre tres decisions. No voteu ni busqueu que agradi a tothom: busqueu un acord <b>prou bo per ara i prou segur per provar-lo</b>. Guanyeu o perdeu plegats.</p>
 <p>Cadascú sap coses que els altres no saben. Algunes són riscos que el grup ha de conèixer. D'altres no. Les cartes no diuen quines són: ho heu de descobrir parlant.</p>
 <h2>Què hi pot haver en una carta</h2>
@@ -106,28 +108,30 @@ REGLES = """<section class="full"><h1>Regles</h1>
 <tr><th>Preocupació</th><td>Una sospita que ara no podeu demostrar. <b>S'anota, però no atura l'acord.</b></td></tr>
 <tr><th>Preferència</th><td>«A mi m'agradaria més…». <b>S'escolta, però no cal fer-hi res.</b></td></tr>
 <tr><th>Recurs</th><td>Una cosa que pot ajudar. <b>S'ofereix quan milloreu la proposta.</b></td></tr></table>
+<div class="nota"><b>Exemple.</b> El grup vol sopar divendres a cal Jan.<br>— «En Jan fa obres i no hi ha cuina.» Si no canviem res, no podrem sopar: <b>objecció</b>. Canviem de casa.<br>— «Potser plourà.» No ho sabem i el sopar és a dins: com a molt, <b>preocupació</b>.<br>— «M'agrada més dissabte.» Divendres també pot venir: <b>preferència</b>.</div>
 <h2>Preparació</h2><ol>
 <li>Poseu el tauler al mig, amb una moneda a <b>Confiança 5</b>, una a <b>Temps 10</b> i una al <b>pas 1</b>.</li>
 <li>Trieu qui facilita el repte A. Llegeix en veu alta les frases del tauler i també juga. Canvieu de persona a cada repte.</li>
 <li>Deixeu la solució cap per avall. Barregeu les 6 cartes de veu del repte i repartiu-les <b>totes</b>, encara que a algú n'hi toquin més.</li>
 <li>Cadascú llegeix les seves en silenci. No es poden ensenyar en tot el repte.</li></ol>
-<h2>Com es juga un repte</h2>
+<span class="num">Regles 1/3</span></section>
+<section class="full regles"><h2>Com es juga un repte</h2>
 <ol><li><b>El motiu.</b> Llegiu la carta de repte. Tothom entén què passa i què cal?</li>
 <li><b>La proposta.</b> Llegiu-la. Només s'hi val a preguntar «què vol dir…?», no «per què…?». Encara no expliqueu què sabeu.</li>
 <li><b>Resposta breu.</b> Una frase cadascú: què us sembla la proposta, d'entrada? Ningú no replica. Podeu insinuar que sabeu alguna cosa, però no expliqueu la carta.</li>
 <li><b>Les mans.</b> Compteu fins a tres i ensenyeu la mà tots alhora:<br><b>Polze amunt:</b> endavant. <b>Palmell vertical, fent girar una mica la mà:</b> tinc una preocupació. <b>Palmell amunt:</b> tinc una possible objecció.<br>Si dubteu entre totes dues coses, palmell amunt. Si no hi ha cap palmell amunt, aneu al pas 6.</li>
-<li><b>Comprovar i millorar.</b> Trieu <b>una</b> persona amb el palmell amunt i comproveu el seu argument (full següent). Després torneu al pas 4.</li>
+<li><b>Comprovar i millorar.</b> Trieu <b>una</b> persona amb el palmell amunt i comproveu el seu argument (vegeu «Pas 5», a sota). Després torneu al pas 4.</li>
 <li><b>L'acord.</b> Celebreu-ho! Escriviu l'acord i trieu la revisió. Qui tingui una preocupació la diu en una frase, i en podeu anotar <b>una</b>.</li>
 <li><b>La prova.</b> Gireu la solució i mireu què ha passat.</li></ol>
-<div class="nota"><b>Exemple de comprovació.</b> El grup vol sopar divendres a cal Jan.<br>— «En Jan fa obres i no hi ha cuina.» Si no canviem res, no podrem sopar: <b>objecció</b>. Canviem de casa.<br>— «Potser plourà.» No ho sabem i el sopar és a dins: com a molt, <b>preocupació</b>.<br>— «M'agrada més dissabte.» Divendres també pot venir: <b>preferència</b>.</div></section>
-<section class="full" style="padding-top:9mm;font-size:9.8pt"><h2 style="margin-top:0">Pas 5: comprovar un argument</h2>
+<h2>Pas 5: comprovar un argument</h2>
 <p><b>Pagueu 1 de temps.</b> La persona explica el que sap amb les seves paraules. El grup es pregunta, si no canviem res:</p>
 <ol><li>Ens portarà a un resultat que volem evitar?</li><li>Ens exposa a un risc que no volem córrer?</li><li>Ens perdem una millora que val la pena?</li></ol>
 <ul><li><b>Tothom veu que sí a alguna:</b> és una objecció. Canvieu la proposta entre tots fins que quedi resolta. Canviar-la no costa temps. Ara és el moment d'oferir recursos.</li>
 <li><b>Tothom veu que no:</b> no és una objecció. La proposta no canvia. Si és una sospita, la podreu anotar al pas 6.</li>
 <li><b>No hi esteu d'acord:</b> qui no ho veu clar diu per què. Després, qui havia parlat diu què queda del seu argument. Si encara no ho resoleu, pagueu 1 de temps més per continuar o deixeu-ho com a preocupació.</li></ul>
 <p>Cada carta es comprova una sola vegada. <b>Si us quedeu sense temps, no podeu comprovar res més</b>, ni en aquest repte ni en els següents: aneu al pas 6 amb la proposta tal com està. Tampoc no podreu triar «revisar aviat».</p>
-<h2>Pas 6: la revisió</h2>
+<span class="num">Regles 2/3</span></section>
+<section class="full regles"><h2>Pas 6: la revisió</h2>
 <table><tr><th></th><th>Cost</th><th>Cada objecció no resolta</th></tr><tr><th>Revisar aviat</th><td>1 de temps</td><td>−1 de confiança</td></tr><tr><th>Revisar d'aquí a un any</th><td>Gratis</td><td>−2 de confiança</td></tr></table>
 <h2>Pas 7: la confiança</h2>
 <p>Cada repte amaga objeccions i preocupacions. No us direm quantes n'hi ha fins que gireu la solució.</p>
@@ -141,7 +145,7 @@ REGLES = """<section class="full"><h1>Regles</h1>
 <table><tr><th>1-7</th><td>Un cercle fràgil: us han quedat massa coses per dir.</td></tr><tr><th>8-11</th><td>Un cercle que funciona.</td></tr><tr><th>12-14</th><td>Un cercle que aprèn: us escolteu i sabeu què cal resoldre i què no.</td></tr></table>
 <h2>Tancament</h2><p>Cinc minuts, una ronda per a cada pregunta:</p><ul><li>Què ha estat a punt de quedar sense dir?</li><li>En quina decisió real ens hauria anat bé fer això?</li></ul>
 
-<p style="font-size:8pt;position:absolute;bottom:9mm;left:18mm;right:18mm">Safe to Try, de Robert Garrigós i col·laboradors. CC BY-SA 4.0. Procés adaptat del patró «Consent Decision-Making» de Sociocracy 3.0, de Bernhard Bockelbrink, James Priest i Liliana David (patterns.sociocracy30.org), CC BY-SA 4.0. Aquest joc no té el seu aval. github.com/robertgarrigos/safe-to-try</p></section>"""
+<span class="num">Regles 3/3</span><p style="font-size:8pt;position:absolute;bottom:16mm;left:18mm;right:18mm">Safe to Try, de Robert Garrigós i col·laboradors. CC BY-SA 4.0. Procés adaptat del patró «Consent Decision-Making» de Sociocracy 3.0, de Bernhard Bockelbrink, James Priest i Liliana David (patterns.sociocracy30.org), CC BY-SA 4.0. Aquest joc no té el seu aval. github.com/robertgarrigos/safe-to-try</p></section>"""
 
 def pista(vals, marques):
     return '<div class="pista">' + "".join(f'<div>{v}<small>{marques.get(v, "")}</small></div>' for v in vals) + "</div>"
