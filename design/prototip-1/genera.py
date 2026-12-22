@@ -120,7 +120,7 @@ REGLES = """<section class="full"><h1>Regles</h1>
 <li><b>L'acord.</b> Celebreu-ho! Escriviu l'acord i trieu la revisió. Qui tingui una preocupació la diu en una frase, i en podeu anotar <b>una</b>.</li>
 <li><b>La prova.</b> Gireu la solució i mireu què ha passat.</li></ol>
 <div class="nota"><b>Exemple de comprovació.</b> El grup vol sopar divendres a cal Jan.<br>— «En Jan fa obres i no hi ha cuina.» Si no canviem res, no podrem sopar: <b>objecció</b>. Canviem de casa.<br>— «Potser plourà.» No ho sabem i el sopar és a dins: com a molt, <b>preocupació</b>.<br>— «M'agrada més dissabte.» Divendres també pot venir: <b>preferència</b>.</div></section>
-<section class="full" style="padding-top:11mm;font-size:10pt"><h2 style="margin-top:0">Pas 5: comprovar un argument</h2>
+<section class="full" style="padding-top:9mm;font-size:9.8pt"><h2 style="margin-top:0">Pas 5: comprovar un argument</h2>
 <p><b>Pagueu 1 de temps.</b> La persona explica el que sap amb les seves paraules. El grup es pregunta, si no canviem res:</p>
 <ol><li>Ens portarà a un resultat que volem evitar?</li><li>Ens exposa a un risc que no volem córrer?</li><li>Ens perdem una millora que val la pena?</li></ol>
 <ul><li><b>Tothom veu que sí a alguna:</b> és una objecció. Canvieu la proposta entre tots fins que quedi resolta. Canviar-la no costa temps. Ara és el moment d'oferir recursos.</li>
@@ -130,7 +130,8 @@ REGLES = """<section class="full"><h1>Regles</h1>
 <h2>Pas 6: la revisió</h2>
 <table><tr><th></th><th>Cost</th><th>Cada objecció no resolta</th></tr><tr><th>Revisar aviat</th><td>1 de temps</td><td>−1 de confiança</td></tr><tr><th>Revisar d'aquí a un any</th><td>Gratis</td><td>−2 de confiança</td></tr></table>
 <h2>Pas 7: la confiança</h2>
-<p>Cada repte amaga objeccions i preocupacions. No us direm quantes n'hi ha fins que gireu la solució. Llegiu-la i moveu la moneda:</p>
+<p>Cada repte amaga objeccions i preocupacions. No us direm quantes n'hi ha fins que gireu la solució.</p>
+<p>Per saber si una objecció està resolta, llegiu el <b>«Resolta si…»</b> de la solució i mireu si el vostre acord ho compleix. Compta el que heu escrit, no el que heu dit. Moveu la moneda:</p>
 <ul><li><b>+1</b> per cada objecció de la solució que el vostre acord resol. Compta encara que qui tenia la carta no hagi dit res i l'hàgiu resolta per casualitat.</li>
 <li><b>−1 o −2</b> per cada objecció no resolta, segons la revisió que heu triat.</li>
 <li><b>+1</b> si la preocupació anotada és la de la solució.</li></ul>
