@@ -1,0 +1,14 @@
+{
+  "id": "B", "idioma": "ca", "titol": "El local sempre brut",
+  "motiu": "Quatre grups fan servir el mateix local. Sovint, qui hi entra se'l troba brut i ha de netejar abans de començar.",
+  "necessitat": "Ens cal que cada grup se'l trobi net i a punt.",
+  "proposta": "Cada grup netejarà el local quan acabi. Els productes de neteja es desaran a l'armari del passadís. El grup que no netegi dues vegades perdrà el torn del mes següent.",
+  "veus": [
+    {"tipus": "objeccio", "text": "Saps que l'armari del passadís es tanca amb clau. Només la té la conserge, que plega a les 17 h. Dos dels grups acaben al vespre.", "resolta_si": "tots els grups poden agafar els productes quan acaben", "si_no": "Els grups del vespre no poden netejar i els treuen el torn."},
+    {"tipus": "recurs", "text": "Tens un bagul amb rodes que no fas servir. El pots portar al local.", "ajuda": 1},
+    {"tipus": "preferencia", "text": "No t'agrada l'olor del producte de neteja que es compra ara. No et fa cap mal."},
+    {"tipus": "preferencia", "text": "Al vespre et fa mandra netejar. Ho pots fer, però preferiries fer-ho un altre dia."},
+    {"tipus": "objeccio", "text": "Saps que els dijous el grup de gent gran acaba a les 12.55 h i el de dansa entra a les 13 h.", "resolta_si": "hi ha temps per netejar entre els dos grups, o aquest cas es resol d'una altra manera", "si_no": "Cada dijous, el grup de dansa es troba el local brut."},
+    {"tipus": "preocupacio", "text": "Sospites que treure el torn a un grup crearà mal ambient. No ho heu fet mai i no saps com aniria."}
+  ]
+}
